@@ -6,7 +6,7 @@ Built with [glimmer-dsl-libui](https://github.com/AndyObtiva/glimmer-dsl-libui).
 
 ## Requirements
 
-- Ruby 3.3+
+- Ruby 4.0+
 - AWS credentials configured via any standard method (environment variables, `~/.aws/credentials`, IAM instance profile, etc.)
 
 ### IAM Permissions
